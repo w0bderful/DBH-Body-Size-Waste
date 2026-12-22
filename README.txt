@@ -1,5 +1,5 @@
 DBH - Body Size Waste
-Version: 1.2.0 (2026-10-24)
+Version: 1.2.1 (2026-12-22)
 Target: RimWorld 1.7 / Dubs Bad Hygiene 3.2.3250 (the 1.6 DLL is kept in 1.6/Assemblies)
 
 How to use

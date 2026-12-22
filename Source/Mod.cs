@@ -53,7 +53,7 @@ namespace DBHBodySizeWaste
             {
                 float factor = Settings.enabled ? WasteMath.Factor(size, Settings.multiplier, Settings.exponent) : 1f;
                 float flush = DubsBadHygiene.ModOption.FlushSize == null ? 1f : DubsBadHygiene.ModOption.FlushSize.Val;
-                ui.Label("DBHW_Example".Translate(size.ToString("0.0"), factor.ToString("0.00"),
+                ui.Label("DBHW_ExampleSewage".Translate(size.ToString("0.0"), factor.ToString("0.00"),
                     WasteStatWorker.Preview("DBHW_ToiletWaste", factor, flush).ToString("0.#"),
                     WasteStatWorker.Preview("DBHW_OutdoorWaste", factor, flush).ToString("0.#")));
             }
